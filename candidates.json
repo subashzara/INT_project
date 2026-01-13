@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Jane Cooper",
+    "email": "jane.cooper@example.com",
+    "status": "Applied",
+    "role": "Frontend Developer",
+    "experience": "3 years",
+    "applied_date": "2023-10-01",
+    "resume_url": "https://example.com/resumes/jane-cooper.pdf"
+  },
+  {
+    "id": 2,
+    "name": "Cody Fisher",
+    "email": "cody.fisher@example.com",
+    "status": "Initial Screening",
+    "role": "QA Engineer",
+    "experience": "5 years",
+    "applied_date": "2023-10-05",
+    "resume_url": "https://example.com/resumes/cody-fisher.pdf"
+  },
+  {
+    "id": 3,
+    "name": "Esther Howard",
+    "email": "esther.howard@example.com",
+    "status": "Technical Interview",
+    "role": "Product Analyst",
+    "experience": "4 years",
+    "applied_date": "2023-10-10",
+    "resume_url": "https://example.com/resumes/esther-howard.pdf"
+  },
+  {
+    "id": 4,
+    "name": "Jenny Wilson",
+    "email": "jenny.wilson@example.com",
+    "status": "Final Interview",
+    "role": "Backend Developer",
+    "experience": "6 years",
+    "applied_date": "2023-10-12",
+    "resume_url": "https://example.com/resumes/jenny-wilson.pdf"
+  },
+  {
+    "id": 5,
+    "name": "Kristin Watson",
+    "email": "kristin.watson@example.com",
+    "status": "Offered",
+    "role": "UI/UX Designer",
+    "experience": "2 years",
+    "applied_date": "2023-10-15",
+    "resume_url": "https://example.com/resumes/kristin-watson.pdf"
+  },
+  {
+    "id": 6,
+    "name": "Cameron Williamson",
+    "email": "cameron.williamson@example.com",
+    "status": "Rejected",
+    "role": "QA Engineer",
+    "experience": "8 years",
+    "applied_date": "2023-10-18",
+    "resume_url": "https://example.com/resumes/cameron-williamson.pdf"
+  },
+  {
+    "id": 7,
+    "name": "Courtney Henry",
+    "email": "courtney.henry@example.com",
+    "status": "Applied",
+    "role": "DevOps Engineer",
+    "experience": "4 years",
+    "applied_date": "2023-10-20",
+    "resume_url": "https://example.com/resumes/courtney-henry.pdf"
+  },
+  {
+    "id": 8,
+    "name": "Theresa Webb",
+    "email": "theresa.webb@example.com",
+    "status": "Initial Screening",
+    "role": "Frontend Developer",
+    "experience": "7 years",
+    "applied_date": "2023-10-22",
+    "resume_url": "https://example.com/resumes/theresa-webb.pdf"
+  }
+]
